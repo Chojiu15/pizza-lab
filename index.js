@@ -8,3 +8,8 @@ function showWelcomeMessage(){
 function greetCustomer(customerName){
     console.log(`Hello, ${customerName}! Welcome to Mario's Pizza!`);
 }
+
+//Tasl 1.3
+calculatePizzaPrice(pizzaPrice, quantitiy){
+    return pizzaPrice * quantitiy;
+}
