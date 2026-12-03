@@ -39,3 +39,41 @@ function getDiscount(totalPrice){
 function calculateFinalPrice(totalPrice, discount){
     return totalPrice - discount;
 }
+
+//Part 3
+const menu = [
+  {
+    name: "Margherita",
+    price: 10,
+    vegetarian: true
+  },
+  {
+    name: "Pepperoni",
+    price: 13,
+    vegetarian: false
+  },
+  {
+    name: "Four Cheese",
+    price: 14,
+    vegetarian: true
+  },
+  {
+    name: "BBQ Chicken",
+    price: 15,
+    vegetarian: false
+  },
+  {
+    name: "Vegetarian",
+    price: 12,
+    vegetarian: true
+  }
+];
+
+// Task 3.1
+function displayMenu(menu){
+
+    for (let i = 0; i < menu.length; i++){
+        const pizza = menu[i];
+        console.log(`${pizza.name} - $${pizza.price} }`);
+}
+}
