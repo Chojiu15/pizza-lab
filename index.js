@@ -33,3 +33,9 @@ function getDiscount(totalPrice){
 
     return discount;
 }
+
+//task 2.2
+// TODO : Bonus
+function calculateFinalPrice(totalPrice, discount){
+    return totalPrice - discount;
+}
