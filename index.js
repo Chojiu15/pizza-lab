@@ -42,7 +42,7 @@ console.log(getDiscount(75));  // 10
 console.log(getDiscount(120)); // 15
 
 //task 2.2
-// TODO : Bonus
+
 function calculateFinalPrice(totalPrice, discount){
 
     // toFixed() format the NUMBER to n 
