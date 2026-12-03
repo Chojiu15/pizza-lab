@@ -77,3 +77,14 @@ function displayMenu(menu){
         console.log(`${pizza.name} - $${pizza.price} }`);
 }
 }
+
+//Task 3.2
+function findPizz(menu, pizzaName) {
+    const pizza = menu.find(pizza => pizza.name === pizzaName);
+    if (pizza) {
+        return pizza;
+    } else {
+        console.log(`Sorry, we don't have ${pizzaName} on the menu.`);
+        return null;
+    }
+}
